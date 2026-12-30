@@ -1,0 +1,16 @@
+merge_protections:
+  - name: hush
+    if:
+      - base = main
+    success_conditions:
+      - author = @hush-team
+  - name: secr
+    if:
+      - base = main
+    success_conditions:
+      - author = @secr
+  - name: madeup
+    if:
+      - base = main
+    success_conditions:
+      - author = @made-up-team-zz
