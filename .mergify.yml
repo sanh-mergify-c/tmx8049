@@ -3,14 +3,22 @@ merge_protections:
     if:
       - base = main
     success_conditions:
-      - author = @hush-team
+      - assignee = @hush-team
   - name: secr
     if:
       - base = main
     success_conditions:
-      - author = @secr
+      - assignee = @secr
   - name: madeup
     if:
       - base = main
     success_conditions:
-      - author = @made-up-team-zz
+      - assignee = @made-up-team-zz
+pull_request_rules:
+  - name: list the members
+    conditions:
+      - base = main
+    actions:
+      request_reviews:
+        users_from_teams:
+          - hush-team
